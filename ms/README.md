@@ -11,3 +11,12 @@
 - Using GitHub Copilot with Vim/Neovim - https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/copilot-for-common-tasks/get-ide-code-suggestions?tool=vimneovim
 - Viewing logs for GitHub Copilot in your environment - https://docs.github.com/en/copilot/how-tos/troubleshoot-copilot/view-logs
 - Getting started with a GitHub Copilot plan - https://docs.github.com/en/copilot/how-tos/manage-your-account/get-started-with-a-copilot-plan
+
+### Github Copilot Prompting
+- https://blog.github.com/ai-and-ml/github-copilot/inside-github-working-with-the-llms-behind-github-copilot/
+- https://blog.github.com/developer-skills/github/how-to-write-better-prompts-for-github-copilot/
+- https://copilot.github.trust.page/
+
+### Github Spaces
+- https://docs.github.com/en/copilot/get-started
+- https://www.youtube.com/watch?v=a0LWEWLUt48
